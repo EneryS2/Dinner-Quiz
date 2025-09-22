@@ -1,0 +1,85 @@
+
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    font-size: 80px;
+    font-weight: 300;
+    text-shadow: 3px 3px 5px white;
+}
+
+body {
+
+    background-image: url(../imagens/5184041.jpg);
+    background-repeat:round;
+    background-size: contain;
+    display: block;
+    font-family: 'Filxgirl';
+
+}
+
+.pai {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+@font-face {
+    font-family: 'Filxgirl';
+    src: url(../fontes/Filxgirl.TTF);
+}
+
+@font-face {
+    font-family: 'BonusHearts';
+    src: url(../fontes/BonusHearts.ttf);
+}
+
+form {
+    background-color: rgba(183, 248, 155, 0.763);
+    width: 800px;
+    height: 650px;
+    border-radius: 50px;
+}
+
+.comida {
+    font-size: 40px;
+    text-decoration: underline;
+}
+
+.bebida {
+    font-size: 40px;
+    text-decoration: underline;
+
+}
+
+.sobremesa {
+    font-size: 40px;
+    text-decoration: underline;
+}
+
+.questao-1 {
+    font-size: 30px;
+}
+
+.questao-2 {
+    font-size: 30px;
+    font-weight: 100;
+}
+
+.questao-3 {
+    font-size: 30px;
+    font-weight: 100px;
+}
+
+p {
+    font-family: 'BonusHearts';
+    font-size: 25px;
+    font-weight: 700px;
+    text-shadow: 3px 3px 5px white;
+}
+
+input {
+    size: 100px;
+    border-radius: 100px;
+    color: black;
+}
